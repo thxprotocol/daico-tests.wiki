@@ -6,7 +6,7 @@
 ## Wallet setup
 
 ### Team Wallet
-Token allocation: 30%
+**Token allocation: 30%**
 This wallet is connected to the Tap that sends Ether from the pollmanaged fund to it’s address every month.
 
 ### Referral Token Wallet
