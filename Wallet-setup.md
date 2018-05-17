@@ -1,11 +1,7 @@
 ### Team Wallet
-**Token allocation: 30%**
+**Token allocation: 40%**
 
 This wallet is connected to the Tap that sends Ether from the pollmanaged fund to it’s address every month.
-
-### Referral Token Wallet
-**Token allocation: 10%** (Available immediately after the crowdsale)
-These tokens are meant for people participating in the referral program.
 
 ### Foundation Token Wallet
 **Token allocation: 20%** (Locked for 365 days from the end of the crowdsale)
