@@ -1,10 +1,3 @@
-# Open Social - DAICO Manual
-
-## Index
-[Wallet Setup](#wallet-setup)
-
-## Wallet setup
-
 ### Team Wallet
 **Token allocation: 30%**
 
